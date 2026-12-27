@@ -41,6 +41,9 @@ as dates, a presentation by slide. Nothing extra needs installing. A scanned PDF
 has no text layer; gptme says so instead of sending an empty page. The ``read``
 tool reads the same files the same way.
 
+Pictures can be PNG, JPEG, GIF, WebP or HEIC, the format of iPhone photos. HEIC is
+not read with Python 3.15 or on Windows for ARM; convert it to JPEG there.
+
 Inside a chat, wrap the reference in backticks: ```@my notes.txt```. Clipboard
 image paste in the CLI inserts an explicit attachment.
 Ordinary pasted text follows the same rules as typed text.
